@@ -1,0 +1,18 @@
+# Ignorar arquivos de sistema e IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs do sistema
+*.log
+
+# Arquivos temporários do XAMPP/PHP
+php_errors.log
+tmp/
+session_data/
